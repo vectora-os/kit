@@ -5,6 +5,7 @@ One reference case per file, named `<agent>-NNN.md`. Validated by `npm run evals
 | Case | Agent | Kind | Difficulty |
 | --- | --- | --- | --- |
 | [product-manager-001](product-manager-001.md) | `product-manager` | golden-output | medium |
+| [product-designer-001](product-designer-001.md) | `product-designer` | golden-output | medium |
 | [delivery-manager-001](delivery-manager-001.md) | `delivery-manager` | golden-output | medium |
 | [software-architect-001](software-architect-001.md) | `software-architect` | decision | hard |
 | [software-engineer-001](software-engineer-001.md) | `software-engineer` | seeded-defect | medium |

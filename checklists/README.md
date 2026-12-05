@@ -16,4 +16,5 @@ Verifiable checklists used as evidence gates ([quality gates](../policies/qualit
 | [Prompt review](prompt-review.md) | `ai-engineer` | prompt changes |
 | [RAG review](rag-review.md) | `ai-engineer` | rag-feature workflow |
 | [MCP review](mcp-review.md) | `security-reviewer` | mcp-integration workflow |
+| [Design review](design-review.md) | `product-designer` | new-feature workflow, UI changes |
 | [Repository audit](repository-audit.md) | `code-reviewer` | periodic audit |

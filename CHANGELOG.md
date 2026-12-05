@@ -2,6 +2,20 @@
 
 All notable changes to Vectora Kit. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/) as defined in [compatibility](docs/compatibility.md).
 
+## [Unreleased]
+
+### Added
+
+- `product-designer` agent (extended, fallback `product-manager`) for UX flows, wireframes, visual directions and interface copy; active in `web-product`, `startup` and `full` ([ADR 0019](docs/framework/adr/0019-product-designer-agent.md), proposed).
+- Skills `ux-design`, `design-exploration`, `ux-writing` and `css-layout`; `css-layout` is also attached to `frontend-engineer`.
+- `templates/design-brief.md`, `checklists/design-review.md` and eval case `product-designer-001`.
+- `design` routing concern with Russian stems for design words.
+
+### Changed
+
+- The `new-feature` workflow has a "UX and visual direction" step in parallel group A and a design review in the independent reviews step; later steps are renumbered.
+- `frontend-engineer` hands flows, visual direction and copy to `product-designer` instead of an undefined "UX/UI owner".
+
 ## [1.0.2] — 2026-12-05
 
 ### Fixed
