@@ -22,4 +22,4 @@ Architecture decisions of Vectora Kit itself. They ship and update with the fram
 | [0016](0016-framework-folders-in-vectora-kit.md) | In a project, the folders Vectora Kit owns live in `vectora-kit/` | accepted |
 | [0017](0017-distribution-through-npm.md) | Vectora Kit is distributed as the `@vectora-os/kit` npm package | accepted |
 | [0018](0018-npm-trusted-publishing.md) | npm releases are staged from GitHub Actions and approved by the owner | accepted |
-| [0019](0019-product-designer-agent.md) | A product-designer agent owns UX, visual direction and interface copy | proposed |
+| [0019](0019-product-designer-agent.md) | A product-designer agent owns UX, visual direction and interface copy | accepted |
