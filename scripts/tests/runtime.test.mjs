@@ -68,6 +68,24 @@ test('router: the team is the workflow plus specialists of the zones the request
   assert.ok(core.covers.includes('security-engineer'));
 });
 
+test('router: design requests add the design concern; technical design does not', () => {
+  for (const request of ['add a redesign of the onboarding page with wireframes', 'Сделай редизайн страницы, нужен макет']) {
+    const r = route(root, request, { profile: 'full' });
+    assert.ok(r.concerns.some((c) => c.id === 'design'), request);
+    assert.ok(r.team.some((m) => m.agent === 'product-designer'), request);
+  }
+  // "Design" alone is not a design term: technical and API design stay with their own zones.
+  for (const request of ['design the database schema for exports', 'add an API endpoint for exports', 'should we use Kafka or RabbitMQ']) {
+    const r = route(root, request, { profile: 'full' });
+    assert.ok(!r.concerns.some((c) => c.id === 'design'), request);
+  }
+  const bug = route(root, 'fix bug: discount rounding is wrong', { profile: 'full' });
+  assert.ok(!bug.team.some((m) => m.agent === 'product-designer'));
+  // In core the designer's workflow step falls back to product-manager.
+  const p = plan(root, 'new-feature', 'x', { profile: 'core' });
+  assert.equal(p.steps.find((s) => s.n === 3).assignees[0].assignee, 'product-manager');
+});
+
 test('router: terms match whole words and phrases, keep stop words and punctuation, never match empty', () => {
   const m = (term, text) => termMatcher(term)(text.toLowerCase());
   assert.equal(m('sign in', 'add sign in with github'), true);

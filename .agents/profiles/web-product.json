@@ -1,5 +1,5 @@
 {
-  "description": "Core plus web stack specialists.",
+  "description": "Core plus web stack specialists and product design.",
   "tiers": [
     "core"
   ],
@@ -7,6 +7,7 @@
     "backend-engineer",
     "frontend-engineer",
     "api-engineer",
-    "database-engineer"
+    "database-engineer",
+    "product-designer"
   ]
 }

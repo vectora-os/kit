@@ -114,7 +114,7 @@ Profiles are files in `.agents/profiles/<name>.json` (`tiers`, `departments`, `a
 | `core` | One generalist per zone (default) |
 | `solo-dev` | One developer: lean team, minimal context |
 | `startup` | Small product team moving fast |
-| `web-product` | Web stack specialists |
+| `web-product` | Web stack specialists and product design |
 | `ai-product` | AI features, retrieval, MCP, ML |
 | `ai-company` | AI-native company: AI engineering plus model and search decisions |
 | `game-dev` | Gameplay, performance, compatibility, engine decisions |

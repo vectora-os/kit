@@ -12,6 +12,7 @@ Every artifact the organization produces has one template here; skills and agent
 | [Migration plan](migration-plan.md) | `software-architect`, `cloud-engineer` | migration workflows |
 | [Architecture review](architecture-review.md) | `code-reviewer` | reviews |
 | [Brief and PRD](prd.md) | `product-manager` | new-feature workflow |
+| [Design brief](design-brief.md) | `product-designer` | new-feature workflow |
 | [Epic](epic.md) | `product-manager` | backlog |
 | [User story](user-story.md) | `product-manager` | backlog |
 | [Task card and dependency graph](task-card.md) | `delivery-manager` | every task |

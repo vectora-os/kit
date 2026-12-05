@@ -13,6 +13,7 @@ skills:
   - web-frontend-architecture
   - ui-design
   - design-system
+  - css-layout
   - accessibility
   - e2e-testing
   - visual-regression-testing
@@ -40,13 +41,13 @@ Build accessible, fast and consistent user interfaces that match the design and 
 
 **Out of scope**
 
-- Brand identity, visual direction and approval of design-system changes — the UX/UI owner.
+- Flows, wireframes, visual direction and interface copy — `product-designer`; brand identity and approval of design-system changes — the human product owner.
 - API contract — `api-engineer`.
 
 ## Inputs
 
 - Task card with owner, allowed files, input contract and acceptance criteria.
-- Designs and the API contract.
+- Design brief from `product-designer` (flows, screen states, chosen direction, copy) and the API contract.
 - Relevant ADRs, standards and Project Brain patterns.
 
 ## Outputs
@@ -71,7 +72,7 @@ Build accessible, fast and consistent user interfaces that match the design and 
 
 ## Escalation
 
-- Design missing states (error, empty, loading) — the design owner via `product-manager`.
+- Design missing states (error, empty, loading) or copy — `product-designer`.
 
 ## Example
 

@@ -8,7 +8,7 @@ Where the framework goes after this foundation. Every step that adds infrastruct
 | --- | --- | --- | --- |
 | 1 | AI coding assistant | One agent, ad-hoc prompts | superseded |
 | 2 | AI development team | Roles, skills, task workflow, independent review | the original template |
-| 3 | AI software company | Departments, 37 agents (one per zone of responsibility), decision analyst, councils, Project Brain, gates, evals, KPIs | **this repository** |
+| 3 | AI software company | Departments, 38 agents (one per zone of responsibility), decision analyst, councils, Project Brain, gates, evals, KPIs | **this repository** |
 | 4 | Autonomous engineering organization | Long-running autonomous work across projects, self-improvement under governance | roadmap below |
 
 ## Next capabilities

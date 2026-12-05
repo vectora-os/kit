@@ -23,6 +23,8 @@ Project terms. A new term is added here first and only then used in documents, c
 | Debate mode | Structured rounds between agents with opposing positions to expose the crux of a disagreement. | [Debate and consensus](organization/debate-and-consensus.md) |
 | Decision agent | `decision-analyst`: the read-only agent that compares alternatives on a standard matrix and recommends with a confidence score; never writes code. | [Decision board](catalog/agents.md#decision-board) |
 | Decision record | A structured comparison of options with weights, scores, recommendation, confidence and reversal conditions. | [Template](../templates/decision-record.md) |
+| Design brief | The `product-designer` artifact that turns a PRD into jobs, flows, screen states, wireframes, the chosen visual direction and copy for implementation. | [Template](../templates/design-brief.md) |
+| Design direction | One of two or three distinct visual concepts (layout, type, colour, density, shape, motion) explored as a prototype; the product owner chooses one. | [Skill](../.agents/skills/design-exploration/SKILL.md) |
 | Department | A group of agents with a shared mission and a core lead. | [Structure](organization/structure.md#departments) |
 | Eval case | A reference task with input, expected result and rubric that proves an agent or skill works. | [Evals](../evals/README.md) |
 | Fallback agent | The core agent that covers an extended agent's zone when the extended agent is not in the active profile. | [Structure](organization/structure.md#activation-profiles) |
