@@ -1,8 +1,8 @@
 # 0019. A product-designer agent owns UX, visual direction and interface copy
 
-Status: proposed
+Status: accepted
 Date: 2026-12-05
-Deciders: repository owner (requested the change on 2026-12-05); council: Engineering Council for the routing change in `policies/team-routing.json`
+Deciders: repository owner (accepted on 2026-12-05); council: Engineering Council for the routing change in `policies/team-routing.json`
 Refines: [0009](0009-minimal-agent-roster.md)
 
 ## Context
@@ -23,7 +23,7 @@ The zone has its own outputs (design brief, exploration prototypes, design revie
 
 ## Decision
 
-Option 3, proposed for the owner's acceptance.
+Option 3.
 
 - `product-designer`: department `product-delivery`, tier `extended`, fallback `product-manager`; active in `web-product`, `startup` and `full`.
 - New skills: `ux-design`, `design-exploration`, `ux-writing` (product), `css-layout` (languages and frameworks).

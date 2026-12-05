@@ -6,7 +6,7 @@ All notable changes to Vectora Kit. Format: [Keep a Changelog](https://keepachan
 
 ### Added
 
-- `product-designer` agent (extended, fallback `product-manager`) for UX flows, wireframes, visual directions and interface copy; active in `web-product`, `startup` and `full` ([ADR 0019](docs/framework/adr/0019-product-designer-agent.md), proposed).
+- `product-designer` agent (extended, fallback `product-manager`) for UX flows, wireframes, visual directions and interface copy; active in `web-product`, `startup` and `full` ([ADR 0019](docs/framework/adr/0019-product-designer-agent.md)).
 - Skills `ux-design`, `design-exploration`, `ux-writing` and `css-layout`; `css-layout` is also attached to `frontend-engineer`.
 - `templates/design-brief.md`, `checklists/design-review.md` and eval case `product-designer-001`.
 - `design` routing concern with Russian stems for design words.
