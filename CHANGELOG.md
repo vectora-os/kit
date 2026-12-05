@@ -4,6 +4,8 @@ All notable changes to Vectora Kit. Format: [Keep a Changelog](https://keepachan
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-06
+
 ### Added
 
 - `product-designer` agent (extended, fallback `product-manager`) for UX flows, wireframes, visual directions and interface copy; active in `web-product`, `startup` and `full` ([ADR 0019](docs/framework/adr/0019-product-designer-agent.md)).
@@ -15,6 +17,7 @@ All notable changes to Vectora Kit. Format: [Keep a Changelog](https://keepachan
 
 - The `new-feature` workflow has a "UX and visual direction" step in parallel group A and a design review in the independent reviews step; later steps are renumbered.
 - `frontend-engineer` hands flows, visual direction and copy to `product-designer` instead of an undefined "UX/UI owner".
+- README and architecture overview show the current counts: 139 skills, 29 templates, 14 checklists.
 
 ## [1.0.2] — 2026-12-05
 
@@ -65,6 +68,7 @@ First release. Vectora Kit installs an AI engineering organization into any repo
 
 - Contributions are accepted under MIT with a Developer Certificate of Origin sign-off on every commit (`git commit -s`), no CLA ([ADR 0013](docs/framework/adr/0013-contributions-under-mit-with-dco.md), [CONTRIBUTING.md](CONTRIBUTING.md)).
 
+[1.1.0]: https://github.com/vectora-os/kit/releases/tag/v1.1.0
 [1.0.2]: https://github.com/vectora-os/kit/releases/tag/v1.0.2
 [1.0.1]: https://github.com/vectora-os/kit/releases/tag/v1.0.1
 [1.0.0]: https://github.com/vectora-os/kit/releases/tag/v1.0.0

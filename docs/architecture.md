@@ -16,7 +16,7 @@ flowchart TB
     CFG[".agents/org.config.json<br/>departments · profiles"]
   end
   subgraph Methods["Methods — how"]
-    SK[".agents/skills/<br/>133 skills"]
+    SK[".agents/skills/<br/>139 skills"]
     WF["workflows/"]
     PB["playbooks/"]
     TPL["templates/ · checklists/ · standards/ · prompts/"]
