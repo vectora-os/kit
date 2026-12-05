@@ -2,7 +2,7 @@
 
 Status: accepted
 Date: 2026-12-05
-Deciders: repository owner (accepted on 2026-12-05); council: Engineering Council for the routing change in `policies/team-routing.json`
+Deciders: repository owner (accepted on 2026-12-05, including the routing change); council: not convened — the owner decided without one
 Refines: [0009](0009-minimal-agent-roster.md)
 
 ## Context
@@ -35,5 +35,5 @@ Option 3.
 
 - Roster: 38 agents, `core` unchanged at 20.
 - In `core` the designer's steps fall back to `product-manager`, so the workflow still runs without the agent.
-- The routing change needs Engineering Council review per [ADR 0009](0009-minimal-agent-roster.md); routing regressions are covered in `scripts/tests/runtime.test.mjs`.
+- The owner accepted the routing change without the Engineering Council review that [ADR 0009](0009-minimal-agent-roster.md) asks for; routing regressions are covered in `scripts/tests/runtime.test.mjs`.
 - Evidence for keeping the agent: eval case `product-designer-001` with and without the skills, and design review findings on real features. If the evals show no gain, the agent is removed and its skills move to `frontend-engineer`.
